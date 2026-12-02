@@ -1,0 +1,2 @@
+$ curl -sS -X PUT http://127.0.0.1:5000/customer/auth/review/1?review=My\ book\ review -H Authorization:\ Bearer\ \<JWT\>
+{"status":"success","data":{"book":{"author":"Chinua Achebe","title":"Things Fall Apart","reviews":{"menna_final_1796216756":"My book review"}}}}

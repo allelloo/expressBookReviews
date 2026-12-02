@@ -1,3 +1,0 @@
-curl http://localhost:5000/isbn/5
-
-{"status":"success","data":{"book":{"author":"Unknown","title":"The Book Of Job","reviews":{}}}}

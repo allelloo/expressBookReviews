@@ -1,0 +1,2 @@
+$ curl -sS -X POST http://127.0.0.1:5000/customer/login -H Content-Type:\ application/json -d \{\"username\":\"menna_final_1796216756\"\,\"password\":\"test-pass-2026\"\}
+{"status":"success","message":"Logged in successfully","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im1lbm5hX2ZpbmFsXzE3OTYyMTY3NTYiLCJpYXQiOjE3OTYyMTY3NTYsImV4cCI6MTc5NjIyMDM1Nn0.twE_kOvlPEVeDjOJ1_fdGio4yihoCeX32SL2jCt1wMI"}

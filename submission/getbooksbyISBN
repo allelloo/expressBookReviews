@@ -1,0 +1,2 @@
+$ curl -sS http://127.0.0.1:5000/isbn/1 
+{"status":"success","data":{"book":{"author":"Chinua Achebe","title":"Things Fall Apart","reviews":{}}}}
